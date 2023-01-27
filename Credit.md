@@ -1,0 +1,7 @@
+Features från andra grupper.
+
+Soraya (Grupp 1) = Loading Animation.
+
+Sara (Grupp 9) = Navbar/ Footer & Contact page.
+
+Ali K (Grupp 9) = About page
