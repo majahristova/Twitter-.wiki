@@ -14,3 +14,4 @@ Special Features från vår grupp.
 Austin = Background Animation in Landing page.
 Milan = Logo bird. 
 Leon = Take away message button
+Maya = Favicon
