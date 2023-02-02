@@ -4,7 +4,11 @@ Soraya (Grupp 1) = Loading Animation.
 
 Sara (Grupp 9) = Navbar/ Footer & Contact page. x2 features
 
-Ali K (Grupp 9) = About page
+Ali K (Grupp 9) = About page.
+
+Alrik = Darkmode & Fixa styling
+
+
 
 Special Features från vår grupp.
 Austin = Background Animation in Landing page.
