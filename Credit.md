@@ -2,7 +2,7 @@ Features från andra grupper.
 
 Soraya (Grupp 1) = Loading Animation.
 
-Sara (Grupp 9) = Navbar/ Footer & Contact page.
+Sara (Grupp 9) = Navbar/ Footer & Contact page. x2 features
 
 Ali K (Grupp 9) = About page
 
